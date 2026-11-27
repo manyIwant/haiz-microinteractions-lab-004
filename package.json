@@ -1,0 +1,11 @@
+{
+  "name": "haiz-microinteractions-lab-004",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "HAIZ Experiment 004 — 连续空间交互与动态导航艺术 (Three Distinct Spatial Bottom-Dock Architectures + Slow-Mo & Frame-Step Acceptance Bench)",
+  "scripts": {
+    "dev": "python3 -m http.server 4177 --bind 127.0.0.1",
+    "verify": "node scripts/verify-lab004.mjs"
+  }
+}
